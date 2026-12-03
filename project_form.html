@@ -1,0 +1,109 @@
+<!-- Roll No: S3F23UBSCS081 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farmer Registration | Zar Nigar</title>
+</head>
+<body>
+
+  <header>
+    <h1>Farmer Registration</h1>
+    <p>Register to sell your produce directly to buyers, with no middlemen
+    taking a cut. Fill in the details below and our market coordinator will
+    verify your account.</p>
+    <p><a href="index.html">&larr; Back to Home</a></p>
+  </header>
+
+  <main>
+    <form action="show_data.php" method="get">
+
+      <input type="hidden" name="roll_no" value="S3F23UBSCS081">
+
+      <p>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname"
+               placeholder="e.g. Muhammad Boota" required>
+      </p>
+
+
+<p>
+  <label for="phone">Phone Number:</label>
+  <input type="tel" id="phone" name="phone"
+         placeholder="e.g. 03001234567"
+          title="Enter an 11-digit phone number, e.g. 03001234567"
+
+         pattern="[0-9]{11}" required><br>
+  <small>We will use this number to send you verification updates via WhatsApp or phone call.</small>
+</p>
+
+
+      <p>
+        <label for="harvest_date">Expected Harvest Date:</label>
+        <input type="date" id="harvest_date" name="harvest_date"><br>
+        <small>Approximate date is fine.</small>
+      </p>
+
+     
+<p>
+  <label for="produce">Main Produce:</label>
+  <input type="text" id="produce" name="produce"
+         placeholder="e.g. Wheat, Rice, Mango, Cotton" required><br>
+  <small>Enter the main crop or produce you want to sell.</small>
+</p>
+
+
+      <fieldset>
+        <legend>Selling Type (choose one)</legend>
+        <input type="radio" id="wholesale" name="selling_type" value="wholesale" required>
+        <label for="wholesale">Wholesale (large quantities)</label>
+        <input type="radio" id="retail" name="selling_type" value="retail">
+        <label for="retail">Retail (small quantities)</label>
+
+</fieldset>
+<p>
+  <label for="selling_unit">Selling Unit:</label>
+<select id="selling_unit" name="selling_unit" required>
+  <option value="">Select Selling Unit</option>
+  <option value="dozen">Dozen (12 pieces)</option>
+  <option value="kg">Kilogram (1 kg)</option>
+  <option value="maund">Maund (40 kg)</option>
+  <option value="quintal">Quintal (100 kg)</option>
+  <option value="ton">Ton (1000 kg)</option>
+</select>
+  <br>
+  <small>Select the unit in which you want to sell your produce.</small>
+</p>
+      
+
+      <fieldset>
+        <legend>Delivery Options (choose any)</legend>
+        <input type="checkbox" id="pickup" name="delivery[]" value="farm_pickup">
+        <label for="pickup">Farm Pickup</label>
+        <input type="checkbox" id="local" name="delivery[]" value="local_delivery">
+        <label for="local">Local Delivery</label>
+        <input type="checkbox" id="cold" name="delivery[]" value="cold_storage">
+        <label for="cold">Cold Storage</label>
+      </fieldset>
+
+      <p>
+        <label for="details">Farm Address and Produce Details:</label><br>
+        <textarea id="details" name="details" rows="4" cols="40"
+                  placeholder="Village, tehsil, district, approximate quantity available..."></textarea>
+      </p>
+
+      <p>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+      </p>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Zar Nigar&trade; &mdash; Fair prices for every farmer.</p>
+  </footer>
+
+</body>
+</html>
